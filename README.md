@@ -6,6 +6,8 @@
 
 **直接用（手機、電腦都可以，不用下載、不用註冊）：https://emilyduet.github.io/sing-in-tune/**
 
+影片：https://youtu.be/XZIBZ5XKjBg
+
 ![偏低 38 音分：把弦轉緊一點](media/tuner.jpg)
 
 ## 怎麼用
